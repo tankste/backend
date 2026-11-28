@@ -13,6 +13,10 @@ defmodule Tankste.ReportWeb.HealthController do
     Prices.list(limit: 10)
 
     conn
-    |> text("OK")
+    |> json(%{status: "ok", version: version_string()})
+  end
+
+  defp version_string() do
+    Application.spec(:report_web, :vsn) |> to_string()
   end
 end

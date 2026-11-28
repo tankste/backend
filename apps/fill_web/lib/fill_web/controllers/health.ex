@@ -17,6 +17,10 @@ defmodule Tankste.FillWeb.HealthController do
     Holidays.list(limit: 10)
 
     conn
-    |> text("OK")
+    |> json(%{status: "ok", version: version_string()})
+  end
+
+  defp version_string() do
+    Application.spec(:fill_web, :vsn) |> to_string()
   end
 end

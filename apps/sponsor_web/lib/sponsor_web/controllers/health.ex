@@ -18,6 +18,10 @@ defmodule Tankste.SponsorWeb.HealthController do
     # AppleReceipts.list(limit: 10)
 
     conn
-    |> text("OK")
+    |> json(%{status: "ok", version: version_string()})
+  end
+
+  defp version_string() do
+    Application.spec(:sponsor_web, :vsn) |> to_string()
   end
 end
