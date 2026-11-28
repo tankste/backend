@@ -56,6 +56,7 @@ defmodule Tankste.Station.PriceSnapshots do
     end
   end
 
+  def create([]), do: :ok
   def create(price_snapshots) when is_list(price_snapshots) do
     # TODO: VERY HACKY x.x
     line_break = """
