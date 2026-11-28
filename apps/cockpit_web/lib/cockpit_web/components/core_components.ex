@@ -17,7 +17,7 @@ defmodule Tankste.CockpitWeb.CoreComponents do
   use Phoenix.Component
 
   alias Phoenix.LiveView.JS
-  import Tankste.CockpitWeb.Gettext
+  use Gettext, backend: Tankste.CockpitWeb.Gettext
 
   @doc """
   Renders a modal.

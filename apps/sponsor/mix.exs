@@ -28,13 +28,13 @@ defmodule Tankste.Sponsor.MixProject do
 
   defp deps do
     [
-      {:phoenix_pubsub, "~> 2.1.1"},
-      {:ecto_sql, "~> 3.11"},
-      {:myxql, "~> 0.6.3"},
-      {:goth, "~> 1.4.2"},
-      {:google_api_android_publisher, "~> 0.30.1"},
-      {:jason, "~> 1.4.1"},
-      {:httpoison, "~> 2.1.0"},
+      {:phoenix_pubsub, "~> 2.4"},
+      {:ecto_sql, "~> 3.14"},
+      {:myxql, "~> 0.9"},
+      {:goth, "~> 1.4"},
+      {:google_api_android_publisher, "~> 0.43"},
+      {:jason, "~> 1.4"},
+      {:httpoison, "~> 3.0"},
     ]
   end
 end

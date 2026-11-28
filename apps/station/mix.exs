@@ -28,13 +28,13 @@ defmodule Tankste.Station.MixProject do
 
   defp deps do
     [
-      {:phoenix_pubsub, "~> 2.1.1"},
-      {:ecto_sql, "~> 3.11"},
-      {:myxql, "~> 0.6.3"},
+      {:phoenix_pubsub, "~> 2.4"},
+      {:ecto_sql, "~> 3.14"},
+      {:myxql, "~> 0.9"},
       {:geocalc, "~> 0.8"},
-      {:tzdata, "~> 1.1"},
+      {:tzdata, "~> 1.2"},
       {:quantum, "~> 3.5"},
-      {:httpoison, "~> 2.1.0"},
+      {:httpoison, "~> 3.0"},
     ]
   end
 end

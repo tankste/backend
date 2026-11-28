@@ -1,7 +1,7 @@
 defmodule Tankste.ReportWeb do
   def controller do
     quote do
-      use Phoenix.Controller, namespace: Tankste.ReportWeb
+      use Phoenix.Controller, formats: [json: "View"]
 
       import Plug.Conn
 

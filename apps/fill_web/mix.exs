@@ -37,13 +37,13 @@ defmodule Tankste.FillWeb.MixProject do
   defp deps do
     [
       {:station, in_umbrella: true},
-      {:plug_cowboy, "~> 2.7.1"},
-      {:phoenix, "~> 1.7.11"},
-      {:phoenix_view, "~> 2.0.3"},
-      {:phoenix_live_reload, "~> 1.4.0", only: :dev},
-      {:jason, "~> 1.4.0"},
+      {:plug_cowboy, "~> 2.9"},
+      {:phoenix, "~> 1.8"},
+      {:phoenix_view, "~> 2.0"},
+      {:phoenix_live_reload, "~> 1.7", only: :dev},
+      {:jason, "~> 1.4"},
       {:geocalc, "~> 0.8"},
-      {:gen_stage, "~> 1.0"}
+      {:gen_stage, "~> 1.3"}
     ]
   end
 end

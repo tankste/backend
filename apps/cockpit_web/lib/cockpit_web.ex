@@ -43,7 +43,7 @@ defmodule Tankste.CockpitWeb do
         layouts: [html: Tankste.CockpitWeb.Layouts]
 
       import Plug.Conn
-      import Tankste.CockpitWeb.Gettext
+      use Gettext, backend: Tankste.CockpitWeb.Gettext
 
       unquote(verified_routes())
     end
@@ -86,7 +86,7 @@ defmodule Tankste.CockpitWeb do
       # Core UI components and translation
       import Tankste.CockpitWeb.CoreComponents
       import Tankste.CockpitWeb.MenuComponents
-      import Tankste.CockpitWeb.Gettext
+      use Gettext, backend: Tankste.CockpitWeb.Gettext
 
       # Shortcut for generating JS commands
       alias Phoenix.LiveView.JS

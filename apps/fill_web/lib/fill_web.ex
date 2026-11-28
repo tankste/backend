@@ -1,7 +1,7 @@
 defmodule Tankste.FillWeb do
   def controller do
     quote do
-      use Phoenix.Controller, namespace: Tankste.FillWeb
+      use Phoenix.Controller, formats: [json: "View"]
 
       import Plug.Conn
 

@@ -1,7 +1,7 @@
 defmodule Tankste.SponsorWeb do
   def controller do
     quote do
-      use Phoenix.Controller, namespace: Tankste.SponsorWeb
+      use Phoenix.Controller, formats: [json: "View"]
 
       import Plug.Conn
 

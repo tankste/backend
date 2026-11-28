@@ -29,9 +29,9 @@ defmodule Tankste.Report.MixProject do
   defp deps do
     [
       {:station, in_umbrella: true},
-      {:phoenix_pubsub, "~> 2.1.1"},
-      {:ecto_sql, "~> 3.11"},
-      {:myxql, "~> 0.6.3"}
+      {:phoenix_pubsub, "~> 2.4"},
+      {:ecto_sql, "~> 3.14"},
+      {:myxql, "~> 0.9"}
     ]
   end
 end
